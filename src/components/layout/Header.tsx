@@ -67,7 +67,7 @@ export function Header() {
     >
       <div className="container-page flex h-16 items-center justify-between md:h-20">
         <a href="#home" className="flex items-center gap-3" aria-label="MC Lại Gia Định">
-          <Image src="/logo.svg" alt="" width={40} height={40} priority className="size-10" />
+          <Image src="/logo.webp" alt="" width={480} height={284} priority className="h-11 w-auto md:h-12" />
           <span className="hidden font-display text-lg font-bold tracking-widest text-gold-gradient sm:block">
             MC LẠI GIA ĐỊNH
           </span>
