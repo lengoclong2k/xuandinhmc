@@ -11,7 +11,7 @@ import type { Localized } from "@/lib/i18n";
  * - `poster`   : ảnh bìa trong /public/images/posters (không có thì hiện ô nền tạm)
  */
 
-export type VideoCategory = "event" | "gala" | "teambuilding" | "reels";
+export type VideoCategory = "event" | "gala" | "teambuilding";
 
 export type VideoItem = {
   id: string;
@@ -30,7 +30,6 @@ export const videoCategories: { id: "all" | VideoCategory; label: Localized }[] 
   { id: "event", label: { vi: "EVENT", en: "EVENT" } },
   { id: "gala", label: { vi: "GALA", en: "GALA" } },
   { id: "teambuilding", label: { vi: "TEAMBUILDING", en: "TEAMBUILDING" } },
-  { id: "reels", label: { vi: "REELS", en: "REELS" } },
 ];
 
 /** Video tự host: file vN.mp4 trên Blob + ảnh bìa /images/posters/vN.webp */
@@ -43,14 +42,6 @@ const vid = (n: number, id: string, vi: string, en: string, client: string, cate
   file: `v${n}.mp4`,
 });
 
-const reel = (n: number, id: string): VideoItem => ({
-  id: `fb-reel-${n}`,
-  title: { vi: `Reel ${n}`, en: `Reel ${n}` },
-  client: "Facebook",
-  category: "reels",
-  facebookUrl: `https://www.facebook.com/reel/${id}`,
-  portrait: true,
-});
 
 export const videos: VideoItem[] = [
   {
@@ -113,13 +104,4 @@ export const videos: VideoItem[] = [
   vid(14, "tb-dh-logistics", "Teambuilding 18 năm DH Logistics", "DH Logistics 18th Anniversary Teambuilding", "DH Logistics", "teambuilding"),
   vid(15, "gala-dh-logistics", "Gala Dinner 18 năm DH Logistics", "DH Logistics 18th Anniversary Gala Dinner", "DH Logistics", "gala"),
   vid(16, "tb-nhua-binh-thuan", "Teambuilding Nhựa Bình Thuận (BPG)", "Binh Thuan Plastic Group Teambuilding", "Nhựa Bình Thuận", "teambuilding"),
-
-  // ---- Video Facebook (nhúng, không tải) ----
-  // Đã bỏ 2 reel Facebook không cho nhúng ("Unavailable", có thể do nhạc bản quyền):
-  //   2988655594775437 và 273977725647869. Muốn dùng thì phải tải file gốc về tự nén và upload.
-  reel(1, "515574919951254"),
-  reel(2, "678089474062625"),
-  reel(3, "781757340168604"),
-  reel(4, "777777374378078"),
-  // Đã bỏ bài đăng story.php (khung bài viết hiện cả caption/like) — chỉ giữ video/reel.
 ];
