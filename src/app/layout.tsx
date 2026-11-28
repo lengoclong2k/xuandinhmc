@@ -26,7 +26,8 @@ export const viewport: Viewport = { themeColor: "#070707" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="vi" className={`${rokkitt.variable} ${montserrat.variable}`}>
+    // suppressHydrationWarning: tiện ích trình duyệt / app có thể chèn class vào <html> trước khi React tải
+    <html lang="vi" className={`${rokkitt.variable} ${montserrat.variable}`} suppressHydrationWarning>
       <body>
         <LangProvider>{children}</LangProvider>
       </body>
