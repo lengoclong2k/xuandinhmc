@@ -7,7 +7,7 @@ import { Reveal } from "@/components/ui/Reveal";
 export function Clients() {
   const s = site.sections.clients;
   return (
-    <section id="clients" className="relative overflow-hidden bg-ink py-20 md:py-28">
+    <section id="clients" className="relative overflow-hidden bg-ink py-12 md:py-28">
       <div className="container-page relative">
         <SectionHeading eyebrow={s.eyebrow} title={s.title} subtitle={s.subtitle} />
 

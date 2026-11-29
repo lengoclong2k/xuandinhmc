@@ -17,7 +17,7 @@ export function VideoShowcase() {
   const list = category === "all" ? videos : videos.filter((v) => v.category === category);
 
   return (
-    <section id="videos" className="bg-ink py-20 md:py-28">
+    <section id="videos" className="bg-ink py-12 md:py-28">
       <div className="container-page">
         <SectionHeading eyebrow={s.eyebrow} title={s.title} subtitle={s.subtitle} aside={s.aside} />
 

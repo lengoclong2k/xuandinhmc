@@ -9,7 +9,7 @@ export function Feedback() {
   if (feedbackImages.length === 0) return null;
   const s = site.sections.feedback;
   return (
-    <section id="feedback" className="bg-ink py-20 md:py-28">
+    <section id="feedback" className="bg-ink py-12 md:py-28">
       <div className="container-page">
         <SectionHeading eyebrow={s.eyebrow} title={s.title} subtitle={s.subtitle} />
         <Carousel showCounter={false}>

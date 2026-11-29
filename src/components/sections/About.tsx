@@ -8,7 +8,7 @@ import { Reveal } from "@/components/ui/Reveal";
 export function About() {
   const s = site.sections.about;
   return (
-    <section id="about" className="bg-coal py-20 md:py-28">
+    <section id="about" className="bg-coal py-12 md:py-28">
       <div className="container-page">
         <SectionHeading eyebrow={s.eyebrow} title={s.title} subtitle={s.subtitle} />
 

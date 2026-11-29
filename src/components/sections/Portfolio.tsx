@@ -15,7 +15,7 @@ export function Portfolio() {
   const [open, setOpen] = useState<number | null>(null);
 
   return (
-    <section id="portfolio" className="bg-coal py-20 md:py-28">
+    <section id="portfolio" className="bg-coal py-12 md:py-28">
       <div className="container-page">
         <SectionHeading eyebrow={s.eyebrow} title={s.title} subtitle={s.subtitle} />
 

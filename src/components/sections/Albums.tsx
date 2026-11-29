@@ -17,7 +17,7 @@ export function Albums() {
   const album = albums.find((a) => a.id === albumId) ?? albums[0];
 
   return (
-    <section id="albums" className="bg-coal py-20 md:py-28">
+    <section id="albums" className="bg-coal py-12 md:py-28">
       <div className="container-page">
         <SectionHeading eyebrow={s.eyebrow} title={s.title} subtitle={s.subtitle} aside={s.aside} />
 
