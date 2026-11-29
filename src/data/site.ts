@@ -19,7 +19,7 @@ export const site = {
     eyebrow: t("MC SỰ KIỆN CHUYÊN NGHIỆP", "PROFESSIONAL EVENT HOST"),
     title: t("MC LẠI GIA ĐỊNH"),
     subtitle: t("Người Nhiệt Huyết", "The Passionate Host"),
-    motto: t("Chuyên nghiệp – Trẻ trung – Hài hước", "Professional – Youthful – Humorous"),
+    motto: t("Chuyên nghiệp – Nhiệt tình – Tâm Huyết", "Professional – Enthusiastic – Dedicated"),
     ctaPrimary: t("KHÁM PHÁ PORTFOLIO", "EXPLORE PORTFOLIO"),
     ctaSecondary: t("XEM VIDEO DẪN", "WATCH VIDEOS"),
     scrollCue: t("CUỘN ĐỂ KHÁM PHÁ", "SCROLL TO EXPLORE"),
